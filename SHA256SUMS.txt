@@ -1,0 +1,16 @@
+# 202020 Android APK SHA-256
+# Paths use the release tag as the directory name.
+# Download the APK from the matching release page, then verify.
+#
+# Stable releases
+e40ab2fcb59efe8edf3ebdccba3979c43a09fb8c154423da066aa36c48f88b1d  V1.7.10/202020-android-v1.7.10+36.apk
+02fe086188a378217c5401eb3f096474726385c3fed1dcd8b59c3041df07a4b5  V1.7.6/202020-v1.7.6.apk
+88cb01fc4dd9144cc2a37afce8898f6ebaf467a9a267484a9dcd6c9cbf6af544  v1.5.1/202020.apk
+1eb9d6f0f65bbdc3012526d9751fe2e096f7f48f71b4b90b53f291e960dfa066  V1.4.1/202020.apk
+8d8122c99963ca02bfc944fb986643d368f9cfc452ad5cc8ccaaee33c2770046  v1.1.0/202020.apk
+36e9351f56a9ed5180d6b92d4caef297c070b79b539148893b3d710b28f2424a  v1.0.9/202020.apk
+6717a0073148e7f4f7eea65df93f55d21840487cfb60f6c77fbc005ebc413a99  v1.0.7/202020.apk
+#
+# Pre-releases
+2d7dbb6cc3490b73ead2d562de415b1408b76483d2f95ca6780390dd7b907379  v1.7.15/202020-android-release-v1.7.15+41.apk
+279d5babb1f2e71feda95c108cb6496db9c3181c2966c1fc23a0d75b1c04bd5b  v1.7.0_Beta/202020-v1.7-beta.apk
