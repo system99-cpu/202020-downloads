@@ -55,11 +55,11 @@ This is the official download repository for 202020 Android APKs.
 | [v1.5.1](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.5.1) | 1.5.1 | 18 | `202020.apk` | 2026-08-24T07:07:48Z | 52,523,101 | `88cb01fc4dd9144cc2a37afce8898f6ebaf467a9a267484a9dcd6c9cbf6af544` |
 | [V1.4.1](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.4.1) | 1.4.1 | 16 | `202020.apk` | 2026-08-23T14:36:50Z | 52,506,625 | `1eb9d6f0f65bbdc3012526d9751fe2e096f7f48f71b4b90b53f291e960dfa066` |
 | [v1.1.0](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.1.0) | 1.2.0 | 13 | `202020.apk` | 2026-08-23T01:15:25Z | 51,509,686 | `8d8122c99963ca02bfc944fb986643d368f9cfc452ad5cc8ccaaee33c2770046` |
-| [v1.0.9](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.0.9) | 1.0.9 | 10 | `202020.apk` | 2026-08-22T14:33:21Z | 51,410,546 | `36e9351f56a9ed5180d6b92d4caef297c070b79b539148893b3d710b28f2424a` |
+| [v1.0.9](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.0.9) | 1.1.0 | 12 | `202020.apk` | 2026-08-22T14:33:21Z | 51,410,546 | `36e9351f56a9ed5180d6b92d4caef297c070b79b539148893b3d710b28f2424a` |
 | [v1.0.7](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.0.7) | 1.0.8 | 9 | `202020.apk` | 2026-08-22T03:58:52Z | 51,049,694 | `6717a0073148e7f4f7eea65df93f55d21840487cfb60f6c77fbc005ebc413a99` |
 
-说明：`v1.1.0` 与 `v1.0.7` 两个历史 Release 的 APK 内部版本名分别为 `1.2.0` 与 `1.0.8`。本仓库保留原始 Release Tag 与原始 APK 文件名，并在此如实标注。  
-Note: the APKs attached to historical releases `v1.1.0` and `v1.0.7` report internal version names `1.2.0` and `1.0.8`. Original release tags and APK filenames are kept unchanged, and the actual version names are shown here.
+说明：`v1.0.9`、`v1.1.0` 与 `v1.0.7` 三个历史 Release 的 APK 内部版本名分别为 `1.1.0`、`1.2.0` 与 `1.0.8`。本仓库保留原始 Release Tag 与原始 APK 文件名，并在此如实标注。  
+Note: the APKs attached to historical releases `v1.0.9`, `v1.1.0`, and `v1.0.7` report internal version names `1.1.0`, `1.2.0`, and `1.0.8`. Original release tags and APK filenames are kept unchanged, and the actual version names are shown here.
 
 ### 预发布 / Pre-releases
 
@@ -76,7 +76,7 @@ Note: the APKs attached to historical releases `v1.1.0` and `v1.0.7` report inte
 - **1.5.1**：护眼模式新增长休息；提醒声音按所选时长循环播放。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.5.1)。
 - **1.4.1**：界面结构重构、首次引导与权限管理优化、交互改进。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.4.1)。
 - **1.1.0**：新增番茄钟模式、语音与系统声音提醒、后台运行设置改进。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.1.0)。
-- **1.0.9**：统一后台运行状态检测与显示、修复英文界面布局。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.0.9)。
+- **1.0.9**（APK 内部版本 1.1.0）：统一后台运行状态检测与显示、修复英文界面布局。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.0.9)。
 - **1.0.7**：首个公开 Android 版本，支持中英文、自动护眼休息、通话保护与导航保护。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.0.7)。
 - **1.7.0_Beta（预发布）**：测试版。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.7.0_Beta)。
 
