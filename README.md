@@ -10,20 +10,20 @@ This repository does not contain the app source code.
 
 ### Latest stable release
 
-Android 1.7.10 (build 36), released 2026-11-09.
+Android 1.8.0 (build 42), released 2026-12-27.
 
-- Download: [202020-android-v1.7.10+36.apk](https://github.com/system99-cpu/202020-downloads/releases/download/V1.7.10/202020-android-v1.7.10+36.apk)
-- Size: 53,591,731 bytes
-- SHA-256: `e40ab2fcb59efe8edf3ebdccba3979c43a09fb8c154423da066aa36c48f88b1d`
+- Download: [202020-android-v1.8.0+42.apk](https://github.com/system99-cpu/202020-downloads/releases/download/v1.8.0/202020-android-v1.8.0%2B42.apk)
+- Size: 54,149,799 bytes
+- SHA-256: `f668f8eb0647ad836ccb5b82abe10617a6542343ec535e232fc842e1de7bc60d`
 - Requirements: Android 7.0 or later
 
 What's new:
 
-- One slider controls the volume of all reminders.
-- Custom reminder music can be up to 3 minutes. New options: 30 seconds, 1 minute, 2 minutes, 3 minutes.
-- Reminder music stops automatically after you end a break from the waiting screen.
-- Fixed floating ball behavior when switching between portrait and landscape.
-- Fixed layout overflow on narrow screens in first-run guidance, guidance center, and quick menu.
+- Smart meeting and call detection: automatically detects Tencent Meeting, WeChat voice and WeChat video call states to avoid unnecessary floating-ball interruption.
+- App whitelist: when a whitelisted app is in the foreground, 202020 does not cover it.
+- Core protection health monitoring.
+- Red-ring warning: when a core protection function is unavailable or abnormal, the floating ball shows a red outer ring.
+- A core protection function that the user has intentionally disabled does not trigger the red-ring warning.
 
 ### Latest pre-release
 
@@ -45,6 +45,7 @@ What's new:
 
 | Tag | Internal version | Build | File name | Released (UTC) | Size (bytes) | SHA-256 |
 |---|---|---|---|---|---|---|
+| [v1.8.0](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.8.0) | 1.8.0 | 42 | `202020-android-v1.8.0+42.apk` | 2026-12-27T01:26:04Z | 54,149,799 | `f668f8eb0647ad836ccb5b82abe10617a6542343ec535e232fc842e1de7bc60d` |
 | [V1.7.10](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.10) | 1.7.10 | 36 | `202020-android-v1.7.10+36.apk` | 2026-11-09T04:06:38Z | 53,591,731 | `e40ab2fcb59efe8edf3ebdccba3979c43a09fb8c154423da066aa36c48f88b1d` |
 | [V1.7.6](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.6) | 1.7.6 | 32 | `202020-v1.7.6.apk` | 2026-09-02T02:24:44Z | 53,329,587 | `02fe086188a378217c5401eb3f096474726385c3fed1dcd8b59c3041df07a4b5` |
 | [v1.5.1](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.5.1) | 1.5.1 | 18 | `202020.apk` | 2026-08-24T07:07:48Z | 52,523,101 | `88cb01fc4dd9144cc2a37afce8898f6ebaf467a9a267484a9dcd6c9cbf6af544` |
@@ -64,8 +65,9 @@ Note: the APKs attached to historical releases `v1.0.9`, `v1.1.0`, and `v1.0.7` 
 
 ### Release notes
 
+- **1.8.0 (latest stable):** smart meeting and call detection for Tencent Meeting, WeChat voice and WeChat video; app whitelist; core protection health monitoring; red-ring warning for unavailable or abnormal core protection; no red ring for functions the user has disabled. See the [release page](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.8.0).
 - **1.7.15 (pre-release):** smart meeting and call detection, app whitelist, core protection health warning. See the [release page](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.7.15).
-- **1.7.10 (latest stable):** global reminder volume, custom reminder music up to 3 minutes, auto-stop music, floating ball and narrow-screen layout fixes. See the [release page](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.10).
+- **1.7.10:** global reminder volume, custom reminder music up to 3 minutes, auto-stop music, floating ball and narrow-screen layout fixes. See the [release page](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.10).
 - **1.7.6:** stability, reliability, and everyday usability improvements. See the [release page](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.6).
 - **1.5.1:** long breaks in eye-care mode; reminder sounds loop for the selected duration. See the [release page](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.5.1).
 - **1.4.1:** UI restructuring, first-run guidance and permission management improvements, interaction improvements. See the [release page](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.4.1).
@@ -82,6 +84,10 @@ Note: the APKs attached to historical releases `v1.0.9`, `v1.1.0`, and `v1.0.7` 
 4. If an older version is installed, install over it. Uninstalling is not required.
 
 Requirements: Android 7.0 (API 24) or later.
+
+### Known observation
+
+- After reinstall, the navigation detection permission must be granted again. The cause is under investigation.
 
 ### Verification
 
@@ -121,20 +127,20 @@ Report installation or usage problems through Issues in this repository.
 
 ### 最新稳定版
 
-Android 1.7.10（build 36），发布于 2026-11-09。
+Android 1.8.0（build 42），发布于 2026-12-27。
 
-- 下载：[202020-android-v1.7.10+36.apk](https://github.com/system99-cpu/202020-downloads/releases/download/V1.7.10/202020-android-v1.7.10+36.apk)
-- 大小：53,591,731 bytes
-- SHA-256：`e40ab2fcb59efe8edf3ebdccba3979c43a09fb8c154423da066aa36c48f88b1d`
+- 下载：[202020-android-v1.8.0+42.apk](https://github.com/system99-cpu/202020-downloads/releases/download/v1.8.0/202020-android-v1.8.0%2B42.apk)
+- 大小：54,149,799 bytes
+- SHA-256：`f668f8eb0647ad836ccb5b82abe10617a6542343ec535e232fc842e1de7bc60d`
 - 系统要求：Android 7.0 或更高版本
 
 更新说明：
 
-- 全局提醒音量控制：用一个滑块统一调整所有提醒声音的音量。
-- 自定义提醒音乐最长可设为 3 分钟，新增 30 秒、1 分钟、2 分钟、3 分钟选项。
-- 点击等待界面结束休息后，提醒音乐自动停止。
-- 修复悬浮球在横竖屏切换时的行为。
-- 修复首次引导、引导中心、快捷菜单在窄屏上的布局溢出问题。
+- 自动检测腾讯会议、微信语音和微信视频状态，避免不必要的悬浮球干扰。
+- 白名单功能：白名单应用处于前台时，202020 不遮挡这些应用。
+- 核心保护健康监测。
+- 核心保护功能异常或不可用时，通过悬浮球红色外圈提示。
+- 核心保护功能由用户主动关闭时，不触发红圈异常提示。
 
 ### 最新预发布
 
@@ -156,6 +162,7 @@ Android 1.7.15（build 41），发布于 2026-12-25。这是预发布版本，�
 
 | Tag | APK 内部版本 | 构建号 | 文件名 | 发布时间 (UTC) | 大小 (bytes) | SHA-256 |
 |---|---|---|---|---|---|---|
+| [v1.8.0](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.8.0) | 1.8.0 | 42 | `202020-android-v1.8.0+42.apk` | 2026-12-27T01:26:04Z | 54,149,799 | `f668f8eb0647ad836ccb5b82abe10617a6542343ec535e232fc842e1de7bc60d` |
 | [V1.7.10](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.10) | 1.7.10 | 36 | `202020-android-v1.7.10+36.apk` | 2026-11-09T04:06:38Z | 53,591,731 | `e40ab2fcb59efe8edf3ebdccba3979c43a09fb8c154423da066aa36c48f88b1d` |
 | [V1.7.6](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.6) | 1.7.6 | 32 | `202020-v1.7.6.apk` | 2026-09-02T02:24:44Z | 53,329,587 | `02fe086188a378217c5401eb3f096474726385c3fed1dcd8b59c3041df07a4b5` |
 | [v1.5.1](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.5.1) | 1.5.1 | 18 | `202020.apk` | 2026-08-24T07:07:48Z | 52,523,101 | `88cb01fc4dd9144cc2a37afce8898f6ebaf467a9a267484a9dcd6c9cbf6af544` |
@@ -175,8 +182,9 @@ Android 1.7.15（build 41），发布于 2026-12-25。这是预发布版本，�
 
 ### 各版本更新说明
 
+- **1.8.0（最新稳定版）**：自动检测腾讯会议、微信语音和微信视频状态；应用白名单；核心保护健康监测；核心保护异常红圈提示；用户主动关闭核心保护时不触发红圈。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.8.0)。
 - **1.7.15（预发布）**：智能会议与通话检测、应用白名单、核心保护健康警告（红圈）。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.7.15)。
-- **1.7.10（最新稳定版）**：全局提醒音量控制、自定义提醒音乐最长 3 分钟、休息结束自动停止音乐、悬浮球横竖屏与窄屏布局修复。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.10)。
+- **1.7.10**：全局提醒音量控制、自定义提醒音乐最长 3 分钟、休息结束自动停止音乐、悬浮球横竖屏与窄屏布局修复。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.10)。
 - **1.7.6**：稳定性、可靠性与日常可用性改进。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.7.6)。
 - **1.5.1**：护眼模式新增长休息；提醒声音按所选时长循环播放。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/v1.5.1)。
 - **1.4.1**：界面结构重构、首次引导与权限管理优化、交互改进。详见 [Release 页面](https://github.com/system99-cpu/202020-downloads/releases/tag/V1.4.1)。
@@ -193,6 +201,10 @@ Android 1.7.15（build 41），发布于 2026-12-25。这是预发布版本，�
 4. 如果已安装旧版本，可直接升级安装，无需先卸载。
 
 系统要求：Android 7.0 (API 24) 或更高版本。
+
+### 已知观察项
+
+- 重装后需重新授权导航检测权限，原因待查。
 
 ### 校验
 

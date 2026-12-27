@@ -3,6 +3,7 @@
 # Download the APK from the matching release page, then verify.
 #
 # Stable releases
+f668f8eb0647ad836ccb5b82abe10617a6542343ec535e232fc842e1de7bc60d  v1.8.0/202020-android-v1.8.0+42.apk
 e40ab2fcb59efe8edf3ebdccba3979c43a09fb8c154423da066aa36c48f88b1d  V1.7.10/202020-android-v1.7.10+36.apk
 02fe086188a378217c5401eb3f096474726385c3fed1dcd8b59c3041df07a4b5  V1.7.6/202020-v1.7.6.apk
 88cb01fc4dd9144cc2a37afce8898f6ebaf467a9a267484a9dcd6c9cbf6af544  v1.5.1/202020.apk
